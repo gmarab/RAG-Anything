@@ -10,10 +10,6 @@ from dotenv import load_dotenv
 load_dotenv(dotenv_path=".env", override=False)
 
 async def main():
-    # Set up API configuration
-#    api_key = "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"
-#    base_url = "your-base-url"  # Optional
-
     # Create RAGAnything configuration
     config = RAGAnythingConfig(
         working_dir="./rag_storage",
