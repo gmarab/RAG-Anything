@@ -59,6 +59,7 @@ dev-dependencies = [
     "flake8",
     "mypy",
     "openai",
+    "ollama",
     "python-dotenv",
 ]
 
